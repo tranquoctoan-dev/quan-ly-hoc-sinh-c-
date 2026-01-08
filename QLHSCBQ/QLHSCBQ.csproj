@@ -1,0 +1,366 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3E962B50-F892-4619-9E54-883971F45FB0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QLHSCBQ</RootNamespace>
+    <AssemblyName>QLHSCBQ</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Diem\frmdiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Diem\frmdiem.Designer.cs">
+      <DependentUpon>frmdiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Diem\frmthemdiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Diem\frmthemdiem.Designer.cs">
+      <DependentUpon>frmthemdiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Diem\frmxoasuadiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Diem\frmxoasuadiem.Designer.cs">
+      <DependentUpon>frmxoasuadiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Giaovien\frmsuaxoagv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Giaovien\frmsuaxoagv.Designer.cs">
+      <DependentUpon>frmsuaxoagv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Giaovien\frmthemgv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Giaovien\frmthemgv.Designer.cs">
+      <DependentUpon>frmthemgv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Giaovien\frmgiaovien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Giaovien\frmgiaovien.Designer.cs">
+      <DependentUpon>frmgiaovien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hocsinh\frmchuyenlop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hocsinh\frmchuyenlop.Designer.cs">
+      <DependentUpon>frmchuyenlop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hocsinh\frmhs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hocsinh\frmhs.Designer.cs">
+      <DependentUpon>frmhs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monhoc\frmmonhoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monhoc\frmmonhoc.Designer.cs">
+      <DependentUpon>frmmonhoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monhoc\frmsuaxoamh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monhoc\frmsuaxoamh.Designer.cs">
+      <DependentUpon>frmsuaxoamh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monhoc\frmthemmh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monhoc\frmthemmh.Designer.cs">
+      <DependentUpon>frmthemmh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TRANGCHU\frmdangnhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TRANGCHU\frmdangnhap.Designer.cs">
+      <DependentUpon>frmdangnhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TRANGCHU\frmmain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TRANGCHU\frmmain.Designer.cs">
+      <DependentUpon>frmmain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hocsinh\frmthemhs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hocsinh\frmthemhs.Designer.cs">
+      <DependentUpon>frmthemhs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lop\frmthemlop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lop\frmthemlop.Designer.cs">
+      <DependentUpon>frmthemlop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TRANGCHU\frmqltk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TRANGCHU\frmqltk.Designer.cs">
+      <DependentUpon>frmqltk.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TRANGCHU\frmtrangchu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TRANGCHU\frmtrangchu.Designer.cs">
+      <DependentUpon>frmtrangchu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lop\frmlop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lop\frmlop.Designer.cs">
+      <DependentUpon>frmlop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Lop\frmxoasualop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lop\frmxoasualop.Designer.cs">
+      <DependentUpon>frmxoasualop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Hocsinh\frmsuaxoa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hocsinh\frmsuaxoa.Designer.cs">
+      <DependentUpon>frmsuaxoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TRANGCHU\frmdoimk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TRANGCHU\frmdoimk.Designer.cs">
+      <DependentUpon>frmdoimk.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Diem\frmdiem.resx">
+      <DependentUpon>frmdiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Diem\frmthemdiem.resx">
+      <DependentUpon>frmthemdiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Diem\frmxoasuadiem.resx">
+      <DependentUpon>frmxoasuadiem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Giaovien\frmsuaxoagv.resx">
+      <DependentUpon>frmsuaxoagv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Giaovien\frmthemgv.resx">
+      <DependentUpon>frmthemgv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Giaovien\frmgiaovien.resx">
+      <DependentUpon>frmgiaovien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hocsinh\frmchuyenlop.resx">
+      <DependentUpon>frmchuyenlop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hocsinh\frmhs.resx">
+      <DependentUpon>frmhs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monhoc\frmmonhoc.resx">
+      <DependentUpon>frmmonhoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monhoc\frmsuaxoamh.resx">
+      <DependentUpon>frmsuaxoamh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monhoc\frmthemmh.resx">
+      <DependentUpon>frmthemmh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TRANGCHU\frmdangnhap.resx">
+      <DependentUpon>frmdangnhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TRANGCHU\frmmain.resx">
+      <DependentUpon>frmmain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hocsinh\frmthemhs.resx">
+      <DependentUpon>frmthemhs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lop\frmthemlop.resx">
+      <DependentUpon>frmthemlop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TRANGCHU\frmqltk.resx">
+      <DependentUpon>frmqltk.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TRANGCHU\frmtrangchu.resx">
+      <DependentUpon>frmtrangchu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lop\frmlop.resx">
+      <DependentUpon>frmlop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Lop\frmxoasualop.resx">
+      <DependentUpon>frmxoasualop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Hocsinh\frmsuaxoa.resx">
+      <DependentUpon>frmsuaxoa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TRANGCHU\frmdoimk.resx">
+      <DependentUpon>frmdoimk.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2122110b3d521c8ec10030c1e48d599b_t.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\phan-mem-quan-ly-hoc-sinh-sinh-vien %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-aesthetic-open-book-png-image_7887066.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-clipart-computer-icons-eye-eye-people-logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cbq.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cbq1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-692279506-170667a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1200x630wa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-inscription-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-refresh-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-excel-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-save-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-update-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-delete-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-delete-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-data-transfer-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-arrow-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-forward-arrow-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536041599399_f638b86dc4533b394c7a586b7585fd7b.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536047874234_f958351a7700c05736af0406157aa86a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536049130535_7af34592d6411f7c891eda159687e6a1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536052356354_fe46a63f76ea92c752d90476e2778bad.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536058466001_4c27834162e6d497dfc2d966dce5496a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536059915304_19cbddb004f96d04bc373a96fb930873.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z6536064560737_00246e5945bbd8b86059371e949d3212.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truong-thpt-cao-ba-quat-quang-nam.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-exit-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\start.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

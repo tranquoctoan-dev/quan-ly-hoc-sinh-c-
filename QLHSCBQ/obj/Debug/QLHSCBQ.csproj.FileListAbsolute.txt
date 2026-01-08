@@ -1,0 +1,310 @@
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Users\xxhm2\source\repos\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmdangnhap.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmdangnhap.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\Guna.UI2.dll
+D:\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\bin\Debug\Guna.UI2.dll
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+C:\Users\xxhm2\Downloads\qlhsthptt\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Users\nguye\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Users\xxhm2\Documents\Zalo Received Files\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Users\ASUS-PRO\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Users\ASUS-PRO\OneDrive\Documents\Zalo Received Files\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+C:\Dowloads\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+C:\Dowloads\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+C:\Dowloads\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe.config
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+C:\Dowloads\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+E:\TranQuocToan_DT22CTT01_HS3\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
+E:\c#\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe.config
+E:\c#\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.exe
+E:\c#\QLHSCBQ\QLHSCBQ\bin\Debug\QLHSCBQ.pdb
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.AssemblyReference.cache
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmdiem.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmthemdiem.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Diem.frmxoasuadiem.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmsuaxoagv.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Giaovien.frmthemgv.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmgiaovien.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmchuyenlop.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmhs.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmmonhoc.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmsuaxoamh.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.monhoc.frmthemmh.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdangnhap.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmmain.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemhs.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmthemlop.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.TRANGCHU.frmqltk.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmtrangchu.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmlop.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmxoasualop.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.Properties.Resources.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmsuaxoa.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.frmdoimk.resources
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.GenerateResource.cache
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.CoreCompileInputs.cache
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.csproj.Up2Date
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.exe
+E:\c#\QLHSCBQ\QLHSCBQ\obj\Debug\QLHSCBQ.pdb
